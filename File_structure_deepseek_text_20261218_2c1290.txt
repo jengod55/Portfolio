@@ -1,0 +1,8 @@
+/
+├── index.html
+├── style.css
+└── assets/
+    ├── headshot.jpg          ← your uploaded headshot
+    ├── logos/                ← drop logo files here later (slots already reserved)
+    ├── images/               ← download Google Photos images here (see note below)
+    └── posters/              ← optional video poster frames
